@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* Smooth purple gradient background */
+    background: linear-gradient(135deg, #4b1979, #8c4bff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.container {
+    width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 35px rgba(0, 0, 0, 0.5);
+    text-align: center; /* center all content inside */
+    display: flex;
+    flex-direction: column; /* stack elements vertically */
+    align-items: center; /* horizontally center children */
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 2em;
+    text-align: center; /* center the title */
+}
+
+.add-stock {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* center input + button row */
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.add-stock input {
+    width: 28%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.add-stock button {
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #a64ff6, #6f00ff);
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.add-stock button:hover {
+    background: linear-gradient(135deg, #8a3bf0, #4b00c2);
+}
+
+.stocks {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card {
+    padding: 15px 20px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25s);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.positive {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.negative {
+    color: #ff5c5c;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.8;
+    text-align: center;
+}
